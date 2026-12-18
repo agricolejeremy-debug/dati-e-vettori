@@ -6,4 +6,9 @@ import { Component } from '@angular/core';
   styleUrl: './user-item.css',
   templateUrl: './user-item.html',
 })
-export class UserItem {}
+export class UserItem {
+  name: string;          // la proprietà name, di tipo string
+  constructor() {
+    this.name = 'felipe'; // la imposta nel costruttore
+  }
+}
